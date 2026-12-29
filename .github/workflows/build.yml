@@ -1,0 +1,25 @@
+name: Build Shop Plugin JAR
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ "**" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.m2
+          key: ${{ runner.os }}-m2-${{ hashFiles('**/pom.xml') }}
+      - run: mvn -B package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UltimateDonutSMP2-Shop-JAR
+          path: target/*.jar
