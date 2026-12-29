@@ -1,0 +1,1318 @@
+# ==============================================================================
+# UltimateDonutSMP2 Shop Configuration
+# /shop is modern DonutSMP Quick Buy with full Auction House integration.
+# ==============================================================================
+
+# General Shop Settings
+SETTINGS:
+  # Make sure if you have this setting set to true,
+  # that your server has the correct safeguards so
+  # if someone spam buys something it doesn't lag your server.
+  DROP-ITEMS-IF-FULL: true
+
+# Shard Shop Menu (/shardshop) — layout locked to Design/Shards Shop
+SHARD-STORE:
+  TITLE: "&8Shard Shop"
+  SIZE: 54
+  CURRENCY: SHARD
+
+  BUTTONS:
+    BALANCE:
+      SLOT: 49
+      MATERIAL: AMETHYST_SHARD
+      NAME: "&fShard Shop"
+      LORE:
+        - "&fYou have &#A303F9{shards} Shards"
+        - ""
+        - "&fVisit our website to purchase shards"
+    RANKS:
+      SLOT: 50
+      MATERIAL: PLAYER_HEAD
+      # Leave HEAD-TEXTURE empty so the icon stays the default Steve head.
+      HEAD-TEXTURE: ""
+      NAME: "&fRanks"
+      LORE:
+        - "&fHave a look"
+
+  PICKAXE-SILK:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_PICKAXE"
+    HIDE-ENCHANTS: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "SILK_TOUCH:1"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&#A303F9Shard Pickaxe"
+    SLOT: 0
+    UNIT-PRICE: 1500
+    LORE:
+      - "&fBreaks 9 Blocks at Once"
+      - "&7Silk Touch"
+      - "&7Efficiency V"
+      - "&7Unbreaking III"
+      - "&7Mending"
+      - "&cLasts 24h"
+      - "&#A303F91.5K Shards"
+    COMMAND: ""
+    AMETHYST-TOOL: DRILL
+    AMETHYST-DURATION: 86400
+    HAND-OVER-ITEM: true
+    KEEP-DISPLAY: true
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  PICKAXE-FORTUNE:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_PICKAXE"
+    HIDE-ENCHANTS: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "FORTUNE:3"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&#A303F9Shard Pickaxe"
+    SLOT: 1
+    UNIT-PRICE: 1500
+    LORE:
+      - "&fBreaks 9 Blocks at Once"
+      - "&7Fortune III"
+      - "&7Efficiency V"
+      - "&7Unbreaking III"
+      - "&7Mending"
+      - "&cLasts 24h"
+      - "&#A303F91.5K Shards"
+    COMMAND: ""
+    AMETHYST-TOOL: DRILL
+    AMETHYST-DURATION: 86400
+    HAND-OVER-ITEM: true
+    KEEP-DISPLAY: true
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  AXE-TREECHOP:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_AXE"
+    HIDE-ENCHANTS: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&#A303F9Shard Axe"
+    SLOT: 2
+    UNIT-PRICE: 1500
+    LORE:
+      - "&fBreaks Full Tree"
+      - "&7Efficiency V"
+      - "&7Unbreaking III"
+      - "&7Mending"
+      - "&cLasts 24h"
+      - "&#A303F91.5K Shards"
+    COMMAND: ""
+    AMETHYST-TOOL: CHOPPER
+    AMETHYST-DURATION: 86400
+    HAND-OVER-ITEM: true
+    KEEP-DISPLAY: true
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  AXE-SELL:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_AXE"
+    HIDE-ENCHANTS: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&#A303F9Shard Selling Axe"
+    SLOT: 3
+    UNIT-PRICE: 1500
+    LORE:
+      - "&fSell Full Chests"
+      - "&7Efficiency V"
+      - "&7Unbreaking III"
+      - "&7Mending"
+      - "&cLasts 24h"
+      - "&#A303F91.5K Shards"
+    COMMAND: ""
+    AMETHYST-TOOL: SELL_AXE
+    AMETHYST-DURATION: 86400
+    HAND-OVER-ITEM: true
+    KEEP-DISPLAY: true
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  SHOVEL-SILK:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_SHOVEL"
+    HIDE-ENCHANTS: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "SILK_TOUCH:1"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&#A303F9Shard Shovel"
+    SLOT: 4
+    UNIT-PRICE: 1500
+    LORE:
+      - "&fBreaks 9 Blocks at Once"
+      - "&7Silk Touch"
+      - "&7Efficiency V"
+      - "&7Unbreaking III"
+      - "&7Mending"
+      - "&cLasts 24h"
+      - "&#A303F91.5K Shards"
+    COMMAND: ""
+    AMETHYST-TOOL: SHOVEL
+    AMETHYST-DURATION: 86400
+    HAND-OVER-ITEM: true
+    KEEP-DISPLAY: true
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  SHOVEL-FORTUNE:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_SHOVEL"
+    HIDE-ENCHANTS: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "FORTUNE:3"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&#A303F9Shard Shovel"
+    SLOT: 5
+    UNIT-PRICE: 1500
+    LORE:
+      - "&fBreaks 9 Blocks at Once"
+      - "&7Fortune III"
+      - "&7Efficiency V"
+      - "&7Unbreaking III"
+      - "&7Mending"
+      - "&cLasts 24h"
+      - "&#A303F91.5K Shards"
+    COMMAND: ""
+    AMETHYST-TOOL: SHOVEL
+    AMETHYST-DURATION: 86400
+    HAND-OVER-ITEM: true
+    KEEP-DISPLAY: true
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  POTION-HASTE:
+    CURRENCY: SHARD
+    MATERIAL: "POTION"
+    HIDE-ENCHANTS: true
+    DISPLAY-NAME: "&#A303F9Shard Potion of Haste"
+    SLOT: 6
+    UNIT-PRICE: 250
+    LORE:
+      - "&cLasts 24h"
+      - "&#A303F9250 Shards"
+    POTION-EFFECTS:
+      - "haste:1:9600"
+    POTION-COLOR: "A303F9"
+    AMETHYST-TOOL: HASTE_POTION
+    AMETHYST-DURATION: 86400
+    KEEP-DISPLAY: true
+    HAND-OVER-ITEM: true
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  ARMOR-HELMET:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_HELMET"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "PROTECTION:4"
+      - "RESPIRATION:3"
+      - "AQUA_AFFINITY:1"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Helmet"
+    SLOT: 7
+    UNIT-PRICE: 750
+    LORE:
+      - "&#A303F9750 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  ARMOR-CHESTPLATE:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_CHESTPLATE"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "PROTECTION:4"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Chestplate"
+    SLOT: 8
+    UNIT-PRICE: 750
+    LORE:
+      - "&#A303F9750 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  ARMOR-LEGGINGS:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_LEGGINGS"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "PROTECTION:4"
+      - "SWIFT_SNEAK:3"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Leggings"
+    SLOT: 9
+    UNIT-PRICE: 750
+    LORE:
+      - "&#A303F9750 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  ARMOR-BOOTS:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_BOOTS"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "PROTECTION:4"
+      - "FEATHER_FALLING:4"
+      - "SOUL_SPEED:3"
+      - "DEPTH_STRIDER:3"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Boots"
+    SLOT: 10
+    UNIT-PRICE: 750
+    LORE:
+      - "&#A303F9750 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  WEAPON-SWORD:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_SWORD"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "SHARPNESS:5"
+      - "SWEEPING_EDGE:3"
+      - "FIRE_ASPECT:2"
+      - "KNOCKBACK:2"
+      - "LOOTING:3"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Sword"
+    SLOT: 11
+    UNIT-PRICE: 750
+    LORE:
+      - "&#A303F9750 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  TOOL-PICKAXE-SILK:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_PICKAXE"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "SILK_TOUCH:1"
+      - "EFFICIENCY:5"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Pickaxe"
+    SLOT: 12
+    UNIT-PRICE: 500
+    LORE:
+      - "&#A303F9500 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  TOOL-PICKAXE-FORTUNE:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_PICKAXE"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "FORTUNE:3"
+      - "EFFICIENCY:5"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Pickaxe"
+    SLOT: 13
+    UNIT-PRICE: 500
+    LORE:
+      - "&#A303F9500 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  TOOL-SHOVEL:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_SHOVEL"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Shovel"
+    SLOT: 14
+    UNIT-PRICE: 400
+    LORE:
+      - "&#A303F9400 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  TOOL-AXE:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_AXE"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "EFFICIENCY:5"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Axe"
+    SLOT: 15
+    UNIT-PRICE: 300
+    LORE:
+      - "&#A303F9300 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  WEAPON-MACE:
+    CURRENCY: SHARD
+    MATERIAL: "MACE"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "WIND_BURST:3"
+      - "DENSITY:5"
+      - "FIRE_ASPECT:2"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fMace"
+    SLOT: 16
+    UNIT-PRICE: 1000
+    LORE:
+      - "&#A303F91K Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  WEAPON-SPEAR:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_SPEAR"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "LUNGE:3"
+      - "SHARPNESS:5"
+      - "FIRE_ASPECT:2"
+      - "KNOCKBACK:2"
+      - "LOOTING:3"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Spear"
+    SLOT: 17
+    UNIT-PRICE: 750
+    LORE:
+      - "&#A303F9750 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  TOOL-HOE:
+    CURRENCY: SHARD
+    MATERIAL: "NETHERITE_HOE"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "SILK_TOUCH:1"
+      - "EFFICIENCY:5"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fNetherite Hoe"
+    SLOT: 18
+    UNIT-PRICE: 250
+    LORE:
+      - "&#A303F9250 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  WEAPON-CROSSBOW:
+    CURRENCY: SHARD
+    MATERIAL: "CROSSBOW"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "PIERCING:4"
+      - "QUICK_CHARGE:3"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fCrossbow"
+    SLOT: 19
+    UNIT-PRICE: 250
+    LORE:
+      - "&#A303F9250 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+  WEAPON-BOW:
+    CURRENCY: SHARD
+    MATERIAL: "BOW"
+    VANILLA-NAME: true
+    ENCHANTMENTS:
+      - "POWER:5"
+      - "FLAME:1"
+      - "PUNCH:2"
+      - "UNBREAKING:3"
+      - "MENDING:1"
+    DISPLAY-NAME: "&fBow"
+    SLOT: 20
+    UNIT-PRICE: 250
+    LORE:
+      - "&#A303F9250 Shards"
+    MIN-QUANTITY: 1
+    MAX-QUANTITY: 1
+    DEFAULT-QUANTITY: 1
+    HIDE-QUANTITY-BUTTONS: true
+
+# ==============================================================================
+# /shop CATEGORIES (End / Nether / Gear / Food / Shard Shop)
+# ==============================================================================
+CATEGORIES:
+  HUB-TITLE: "&8Shop"
+  HUB-SIZE: 27
+  ORDER: [END, NETHER, GEAR, FOOD, SHARD]
+  END:
+    ENABLED: true
+    OPENS-PAGE: END-PAGE
+    MATERIAL: END_STONE
+    DISPLAY-NAME: "&#BE29F1&lᴇɴᴅ"
+    SLOT: 11
+    LORE:
+      - ""
+      - "&7Have a look inside"
+  NETHER:
+    ENABLED: true
+    OPENS-PAGE: NETHER-PAGE
+    MATERIAL: NETHERRACK
+    DISPLAY-NAME: "&#F12941&lɴᴇᴛʜᴇʀ"
+    SLOT: 12
+    LORE:
+      - ""
+      - "&7Have a look inside"
+  GEAR:
+    ENABLED: true
+    OPENS-PAGE: GEAR-PAGE
+    MATERIAL: TOTEM_OF_UNDYING
+    DISPLAY-NAME: "&#29F1B8&lɢᴇᴀʀ"
+    SLOT: 13
+    LORE:
+      - ""
+      - "&7Have a look inside"
+  FOOD:
+    ENABLED: true
+    OPENS-PAGE: FOOD-PAGE
+    MATERIAL: COOKED_BEEF
+    DISPLAY-NAME: "&#F1DB29&lꜰᴏᴏᴅ"
+    SLOT: 14
+    LORE:
+      - ""
+      - "&7Have a look inside"
+  SHARD:
+    ENABLED: true
+    OPENS-PAGE: SHARD-SHOP-PAGE
+    MATERIAL: AMETHYST_SHARD
+    DISPLAY-NAME: "&#EE29F1&lѕ&#E226F0&lʜ&#D623EE&lᴀ&#CA1FED&lʀ&#BE1CEB&lᴅ&#B219EA&lѕ &#9A13E7&lѕ&#8E0FE6&lʜ&#820CE4&lᴏ&#7609E3&lᴘ"
+    SLOT: 15
+    LORE:
+      - ""
+      - "&7Have a look inside"
+
+# Back button used in every category menu (slot is set per menu with RETURN-BUTTON-SLOT)
+RETURN-BUTTON:
+  MATERIAL: RED_STAINED_GLASS_PANE
+  DISPLAY-NAME: "&cBack"
+  LORE:
+    - "&7Return to the shop"
+
+END-PAGE:
+  TITLE: "&8Shop: The End"
+  SIZE: 27
+  CURRENCY: MONEY
+  RETURN-BUTTON-SLOT: 18
+  ITEMS:
+    ENDER_CHEST:
+      MATERIAL: ENDER_CHEST
+      DISPLAY-NAME: "&fEnder Chest"
+      SLOT: 9
+      UNIT-PRICE: 950.0
+
+    ENDER_PEARL:
+      MATERIAL: ENDER_PEARL
+      DISPLAY-NAME: "&fEnder Pearl"
+      SLOT: 10
+      UNIT-PRICE: 85.0
+
+    END_STONE:
+      MATERIAL: END_STONE
+      DISPLAY-NAME: "&fEnd Stone"
+      SLOT: 11
+      UNIT-PRICE: 5.0
+      LORE:
+        - "&716x = &a$128"
+      MIN-QUANTITY: 1
+      MAX-QUANTITY: 64
+      DEFAULT-QUANTITY: 16
+
+    DRAGON_BREATH:
+      MATERIAL: DRAGON_BREATH
+      DISPLAY-NAME: "&fDragon Breath"
+      SLOT: 12
+      UNIT-PRICE: 420.0
+
+    END_ROD:
+      MATERIAL: END_ROD
+      DISPLAY-NAME: "&fEnd Rod"
+      SLOT: 13
+      UNIT-PRICE: 60.0
+
+    CHORUS_FRUIT:
+      MATERIAL: CHORUS_FRUIT
+      DISPLAY-NAME: "&fChorus Fruit"
+      SLOT: 14
+      UNIT-PRICE: 32.0
+
+    POPPED_CHORUS_FRUIT:
+      MATERIAL: POPPED_CHORUS_FRUIT
+      DISPLAY-NAME: "&fPopped Chorus Fruit"
+      SLOT: 15
+      UNIT-PRICE: 34.0
+
+    SHULKER_SHELL:
+      MATERIAL: SHULKER_SHELL
+      DISPLAY-NAME: "&fShulker Shell"
+      SLOT: 16
+      UNIT-PRICE: 640.0
+
+    SHULKER_BOX:
+      MATERIAL: SHULKER_BOX
+      DISPLAY-NAME: "&fShulker Box"
+      SLOT: 17
+      UNIT-PRICE: 1400.0
+
+NETHER-PAGE:
+  TITLE: "&8Shop: Nether"
+  SIZE: 27
+  CURRENCY: MONEY
+  RETURN-BUTTON-SLOT: 18
+  ITEMS:
+    BLAZE_ROD:
+      MATERIAL: BLAZE_ROD
+      DISPLAY-NAME: "&fBlaze Rod"
+      SLOT: 9
+      UNIT-PRICE: 130.0
+
+    NETHER_WART:
+      MATERIAL: NETHER_WART
+      DISPLAY-NAME: "&fNether Wart"
+      SLOT: 10
+      UNIT-PRICE: 24.0
+
+    GLOWSTONE_DUST:
+      MATERIAL: GLOWSTONE_DUST
+      DISPLAY-NAME: "&fGlowstone Dust"
+      SLOT: 11
+      UNIT-PRICE: 20.0
+
+    MAGMA_CREAM:
+      MATERIAL: MAGMA_CREAM
+      DISPLAY-NAME: "&fMagma Cream"
+      SLOT: 12
+      UNIT-PRICE: 85.0
+
+    GHAST_TEAR:
+      MATERIAL: GHAST_TEAR
+      DISPLAY-NAME: "&fGhast Tear"
+      SLOT: 13
+      UNIT-PRICE: 320.0
+
+    NETHER_QUARTZ:
+      MATERIAL: QUARTZ
+      DISPLAY-NAME: "&fNether Quartz"
+      SLOT: 14
+      UNIT-PRICE: 38.0
+
+    SOUL_SAND:
+      MATERIAL: SOUL_SAND
+      DISPLAY-NAME: "&fSoul Sand"
+      SLOT: 15
+      UNIT-PRICE: 14.0
+
+    MAGMA_BLOCK:
+      MATERIAL: MAGMA_BLOCK
+      DISPLAY-NAME: "&fMagma Block"
+      SLOT: 16
+      UNIT-PRICE: 22.0
+
+    CRYING_OBSIDIAN:
+      MATERIAL: CRYING_OBSIDIAN
+      DISPLAY-NAME: "&fCrying Obsidian"
+      SLOT: 17
+      UNIT-PRICE: 140.0
+
+GEAR-PAGE:
+  TITLE: "&8Shop: Gear"
+  SIZE: 27
+  CURRENCY: MONEY
+  RETURN-BUTTON-SLOT: 18
+  ITEMS:
+    OBSIDIAN:
+      MATERIAL: OBSIDIAN
+      DISPLAY-NAME: "&fObsidian"
+      SLOT: 9
+      UNIT-PRICE: 90.0
+
+    END_CRYSTAL:
+      MATERIAL: END_CRYSTAL
+      DISPLAY-NAME: "&fEnd Crystal"
+      SLOT: 10
+      UNIT-PRICE: 420.0
+
+    RESPAWN_ANCHOR:
+      MATERIAL: RESPAWN_ANCHOR
+      DISPLAY-NAME: "&fRespawn Anchor"
+      SLOT: 11
+      UNIT-PRICE: 1150.0
+
+    GLOWSTONE:
+      MATERIAL: GLOWSTONE
+      DISPLAY-NAME: "&fGlowstone"
+      SLOT: 12
+      UNIT-PRICE: 80.0
+
+    TOTEM_OF_UNDYING:
+      MATERIAL: TOTEM_OF_UNDYING
+      DISPLAY-NAME: "&fTotem of Undying"
+      SLOT: 13
+      UNIT-PRICE: 1900.0
+
+    ENDER_PEARL:
+      MATERIAL: ENDER_PEARL
+      DISPLAY-NAME: "&fEnder Pearl"
+      SLOT: 14
+      UNIT-PRICE: 85.0
+
+    GOLDEN_APPLE:
+      MATERIAL: GOLDEN_APPLE
+      DISPLAY-NAME: "&fGolden Apple"
+      SLOT: 15
+      UNIT-PRICE: 290.0
+
+    EXPERIENCE_BOTTLE:
+      MATERIAL: EXPERIENCE_BOTTLE
+      DISPLAY-NAME: "&fExperience Bottle"
+      SLOT: 16
+      UNIT-PRICE: 110.0
+
+    ARROW_SLOW_FALLING:
+      MATERIAL: TIPPED_ARROW
+      DISPLAY-NAME: "&fArrow of Slow Falling (0:30)"
+      SLOT: 17
+      UNIT-PRICE: 45.0
+      POTION-EFFECTS:
+        - "slow_falling:0:600"
+
+FOOD-PAGE:
+  TITLE: "&8Shop: Food"
+  SIZE: 27
+  CURRENCY: MONEY
+  RETURN-BUTTON-SLOT: 18
+  ITEMS:
+    POTATO:
+      MATERIAL: POTATO
+      DISPLAY-NAME: "&fPotato"
+      SLOT: 9
+      UNIT-PRICE: 15.0
+
+    SWEET_BERRIES:
+      MATERIAL: SWEET_BERRIES
+      DISPLAY-NAME: "&fSweet Berries"
+      SLOT: 10
+      UNIT-PRICE: 11.0
+
+    MELON_SLICE:
+      MATERIAL: MELON_SLICE
+      DISPLAY-NAME: "&fMelon Slice"
+      SLOT: 11
+      UNIT-PRICE: 6.0
+
+    CARROT:
+      MATERIAL: CARROT
+      DISPLAY-NAME: "&fCarrot"
+      SLOT: 12
+      UNIT-PRICE: 16.0
+
+    APPLE:
+      MATERIAL: APPLE
+      DISPLAY-NAME: "&fApple"
+      SLOT: 13
+      UNIT-PRICE: 36.0
+
+    COOKED_CHICKEN:
+      MATERIAL: COOKED_CHICKEN
+      DISPLAY-NAME: "&fCooked Chicken"
+      SLOT: 14
+      UNIT-PRICE: 18.0
+
+    COOKED_BEEF:
+      MATERIAL: COOKED_BEEF
+      DISPLAY-NAME: "&fSteak"
+      SLOT: 15
+      UNIT-PRICE: 26.0
+
+    GOLDEN_CARROT:
+      MATERIAL: GOLDEN_CARROT
+      DISPLAY-NAME: "&fGolden Carrot"
+      SLOT: 16
+      UNIT-PRICE: 60.0
+
+    GOLDEN_APPLE:
+      MATERIAL: GOLDEN_APPLE
+      DISPLAY-NAME: "&fGolden Apple"
+      SLOT: 17
+      UNIT-PRICE: 290.0
+
+SHARD-SHOP-PAGE:
+  TITLE: "&8Shard Shop"
+  SIZE: 27
+  CURRENCY: SHARD
+  RETURN-BUTTON-SLOT: 18
+  ITEMS:
+    COMMON_CRATE_KEY:
+      MATERIAL: WHITE_CANDLE
+      DISPLAY-NAME: "&fCommon Crate Key"
+      SLOT: 2
+      UNIT-PRICE: 200
+      COMMAND: "crate key {player} common {amount}"
+      HAND-OVER-ITEM: false
+
+    PRIME_CRATE_KEY:
+      MATERIAL: BLUE_CANDLE
+      DISPLAY-NAME: "&bPrime Crate Key"
+      SLOT: 3
+      UNIT-PRICE: 1500
+      COMMAND: "crate key {player} prime {amount}"
+      HAND-OVER-ITEM: false
+
+    GOLD_CRATE_KEY:
+      MATERIAL: YELLOW_CANDLE
+      DISPLAY-NAME: "&6Gold Crate Key"
+      SLOT: 4
+      UNIT-PRICE: 1500
+      COMMAND: "crate key {player} gold {amount}"
+      HAND-OVER-ITEM: false
+
+    AMETHYST_CRATE_KEY:
+      MATERIAL: PURPLE_CANDLE
+      DISPLAY-NAME: "&dAmethyst Crate Key"
+      SLOT: 5
+      UNIT-PRICE: 4000
+      COMMAND: "crate key {player} amethyst {amount}"
+      HAND-OVER-ITEM: false
+
+    CRIMSON_CRATE_KEY:
+      MATERIAL: RED_CANDLE
+      DISPLAY-NAME: "&cCrimson Crate Key"
+      SLOT: 6
+      UNIT-PRICE: 2000
+      COMMAND: "crate key {player} crimson {amount}"
+      HAND-OVER-ITEM: false
+
+    PIG_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&ePig Spawner"
+      SLOT: 9
+      UNIT-PRICE: 300.0
+      COMMAND: "spawner give {player} PIG {amount}"
+      HAND-OVER-ITEM: false
+
+    COW_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&eCow Spawner"
+      SLOT: 10
+      UNIT-PRICE: 380.0
+      COMMAND: "spawner give {player} COW {amount}"
+      HAND-OVER-ITEM: false
+
+    ZOMBIE_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&eZombie Spawner"
+      SLOT: 11
+      UNIT-PRICE: 440.0
+      COMMAND: "spawner give {player} ZOMBIE {amount}"
+      HAND-OVER-ITEM: false
+
+    SPIDER_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&eSpider Spawner"
+      SLOT: 12
+      UNIT-PRICE: 520.0
+      COMMAND: "spawner give {player} SPIDER {amount}"
+      HAND-OVER-ITEM: false
+
+    SKELETON_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&eSkeleton Spawner"
+      SLOT: 13
+      UNIT-PRICE: 560.0
+      COMMAND: "spawner give {player} SKELETON {amount}"
+      HAND-OVER-ITEM: false
+
+    CREEPER_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&eCreeper Spawner"
+      SLOT: 14
+      UNIT-PRICE: 900.0
+      COMMAND: "spawner give {player} CREEPER {amount}"
+      HAND-OVER-ITEM: false
+
+    PIGLIN_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&ePiglin Spawner"
+      SLOT: 15
+      UNIT-PRICE: 820.0
+      COMMAND: "spawner give {player} PIGLIN {amount}"
+      HAND-OVER-ITEM: false
+
+    BLAZE_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&eBlaze Spawner"
+      SLOT: 16
+      UNIT-PRICE: 1250.0
+      COMMAND: "spawner give {player} BLAZE {amount}"
+      HAND-OVER-ITEM: false
+
+    IRON_GOLEM_SPAWNER:
+      MATERIAL: SPAWNER
+      DISPLAY-NAME: "&eIron Golem Spawner"
+      SLOT: 17
+      UNIT-PRICE: 2200.0
+      COMMAND: "spawner give {player} IRON_GOLEM {amount}"
+      HAND-OVER-ITEM: false
+
+
+# Configuration section for Shop Web Analytics Server
+
+# Configuration section for Shop Web Analytics Server
+SHOP-GUI:
+  SHOW-AUCTION-PRICE: false
+  # Configuration section for Item.
+  ITEM:
+    # Configuration section for Lore.
+    LORE:
+    - '&7Price: {shop_price}'
+    - ''
+    - '&eBuy this item'
+  FAVORITES:
+    ENABLED: false
+  WEB-SERVER:
+    # Set to true to enable the embedded Shop Analytics web server
+    ENABLED: false
+    # Port for the embedded web server (e.g. 8080 or 25580)
+    PORT: 8080
+    # Optional custom domain or public URL (e.g. "https://stats.ultimatedonutsmp2mc.net" or "http://192.168.1.15:8080/stats")
+    # If left empty (""), it automatically resolves to http://localhost:<PORT>/stats
+    PUBLIC-URL: ""
+
+# Quick Buy configuration (/shop overhaul)
+QUICK-BUY:
+  # /shop opens Quick Buy. false opens the category menu instead, and /shop legacy always does
+  ENABLED: true
+
+  # Action bar message displayed above the hotbar when purchasing an item
+  # Placeholders: {amount}, {item}, {price}, {price_formatted}
+  ACTIONBAR-TEXT: "&fYours: {amount} {item} for &a$ &f{price}"
+
+  # Optional override for the purchase sound. Leave blank to use sounds.yml QUICK_BUY.PURCHASED.
+  PURCHASE-SOUND: "minecraft:entity.experience_orb.pickup|1.0|1.0"
+
+  # Dynamic pricing settings for Quick Buy and market price estimation
+  PRICING:
+    # Whether to follow the lowest active Auction House price when available
+    USE-AUCTION-HOUSE: true
+    # Multiplier applied when using baseline price from worth.yml (default: 1.0)
+    WORTH-MULTIPLIER: 1.0
+    # Automatically calculate a fair balanced price for items missing from worth.yml
+    AUTO-BALANCE-MISSING: true
+    # Multiplier applied to automatically balanced prices (default: 1.0)
+    AUTO-BALANCE-MULTIPLIER: 1.0
+    # WORTH (default) still prices items that are not listed under FIXED-ITEMS from worth.yml.
+    # AUCTION-ONLY leaves those items out of stock until a matching auction listing exists.
+    # A material under FIXED-ITEMS sells at that price per item even when the auction house is empty.
+    # A cheaper auction listing still wins. A more expensive listing is ignored.
+    # Enchantment worth from worth.yml is added on top, so a sharpness sword costs more than the plain sword.
+    # ENCHANTED_BOOK is the exception. That one price covers every enchant and level, including a book
+    # with more than one enchant. Worth.yml is not added.
+    # A line such as ENCHANTED_BOOK:SHARPNESS:3 overrides just that book.
+    # Names are Bukkit materials. Quote a namespaced id, for example "minecraft:stick".
+    UNLISTED: WORTH
+    # FIXED-ITEMS:
+    #   STICK: 1.0
+    #   DIAMOND: 50.0
+    #   ENCHANTED_BOOK: 23332
+    #   ENCHANTED_BOOK:SHARPNESS:3: 5000
+
+  # Main GUI title and inventory size
+  TITLE: '&8Quick Buy'
+  SIZE: 54
+
+  # Item selection dialog configuration (Choose Item screen)
+  CHOOSE-ITEM:
+    # Mode for obtaining selectable items:
+    # VANILLA: all items/blocks/armor/swords directly from vanilla Minecraft matching the server version (default)
+    # CUSTOM: items configured in worth.yml
+    MODE: VANILLA
+    # Maximum number of items to display in the selection list (default: 2000)
+    MAX-ITEMS: 2000
+    # Extra materials hidden from Quick Buy's Choose Item screen. Does not affect /orders.
+    # Wildcards such as *_SPAWN_EGG are allowed.
+    # Command-block variants, infested blocks, and spawn eggs are always hidden even if omitted here.
+    BLACKLIST:
+      - BEDROCK
+      - BARRIER
+      - COMMAND_BLOCK
+      - CHAIN_COMMAND_BLOCK
+      - REPEATING_COMMAND_BLOCK
+      - COMMAND_BLOCK_MINECART
+      - STRUCTURE_BLOCK
+      - STRUCTURE_VOID
+      - JIGSAW
+      - LIGHT
+      - DEBUG_STICK
+      - KNOWLEDGE_BOOK
+      - TEST_BLOCK
+      - TEST_INSTANCE_BLOCK
+      - END_PORTAL_FRAME
+      - SPAWNER
+      - TRIAL_SPAWNER
+      - VAULT
+      - SPAWNER_EGG
+      - REINFORCED_DEEPSLATE
+      - BUDDING_AMETHYST
+      - FARMLAND
+      - DIRT_PATH
+      - CHORUS_PLANT
+      - PETRIFIED_OAK_SLAB
+      - FROGSPAWN
+      - SUSPICIOUS_SAND
+      - SUSPICIOUS_GRAVEL
+      - '*_SPAWN_EGG'
+      - 'INFESTED_*'
+
+  # Bedrock freezes on the Choose Item dialog, which is one button per material.
+  # Floodgate players get a paged form with search. Submitting search stays on that form.
+  # Without Floodgate, search asks in chat. false uses the chest catalogue for pinning.
+  BEDROCK:
+    ENABLED: true
+    PAGE-SIZE: 20
+
+  # Configuration for empty grid slots (slots 0-44)
+  EMPTY-SLOT:
+    MATERIAL: GRAY_STAINED_GLASS_PANE
+    NAME: '&fFree Slot'
+    LORE:
+    - '&o&7Pick what you'
+    - '&o&7buy most often'
+
+  # Item display and pricing lore formats for pinned quick buy items
+  ITEM:
+    PRICE-FORMAT: '&a$ &f{price}'
+    OUT-OF-STOCK: '&cSold out'
+    EDIT-REMOVE-LORE: '&o&7Take it off'
+    EDIT-RESTORE-LORE: '&o&7Put it back'
+
+  # Bottom navigation buttons in Quick Buy GUI
+  BUTTONS:
+    FILTER:
+      SLOT: 47
+      MATERIAL: HOPPER
+      NAME: '&fFilter'
+      LORE: '&o&7Next option'
+      # The names of the options below the lore
+      OPTIONS:
+        DEFAULT: 'Default'
+        CHEAPEST: 'Cheapest'
+        MOST_EXPENSIVE: 'Most Expensive'
+        NAME: 'Name'
+    REFRESH:
+      SLOT: 48
+      MATERIAL: ENDER_CHEST
+      NAME: '&fQuick Buy'
+      LORE:
+      - '&o&7Load the prices again'
+    AUCTION:
+      SLOT: 49
+      MATERIAL: ANVIL
+      NAME: '&fAuction'
+      LORE:
+      - '&o&7Open it'
+    SEARCH:
+      SLOT: 50
+      MATERIAL: OAK_SIGN
+      NAME: '&fSearch'
+      LORE:
+      - '&o&7Start a search'
+      ACTIVE-QUERY-LORE:
+      - '&7Current: &e{query}'
+      - '&8Right-click to clear'
+    YOUR-ITEMS:
+      SLOT: 51
+      MATERIAL: CHEST
+      NAME: '&fMy Listings'
+      LORE:
+      - '&o&7Open it'
+    EDIT:
+      SLOT: 53
+      MATERIAL: STICK
+      NAME: '&fEdit'
+      LORE-NORMAL: '&o&7Change what is in here'
+      LORE-EDITING: '&o&7Keep the changes'
+
+  # Default pinned items for Quick Buy (leave commented out for an empty grid like default DonutSMP)
+  # DEFAULT-ENTRIES:
+  #   # Example configuration for default pinned quick buy items:
+  #   0:
+  #     MATERIAL: TOTEM_OF_UNDYING
+  #     AMOUNT: 1
+  #   1:
+  #     MATERIAL: GOLDEN_APPLE
+  #     AMOUNT: 64
+  #   2:
+  #     MATERIAL: END_CRYSTAL
+  #     AMOUNT: 64
+  #   3:
+  #     MATERIAL: RESPAWN_ANCHOR
+  #     AMOUNT: 64
+  #   4:
+  #     MATERIAL: GLOWSTONE
+  #     AMOUNT: 64
+  #   5:
+  #     MATERIAL: OBSIDIAN
+  #     AMOUNT: 64
+  #   6:
+  #     MATERIAL: EXPERIENCE_BOTTLE
+  #     AMOUNT: 64
+  #   7:
+  #     MATERIAL: FIREWORK_ROCKET
+  #     AMOUNT: 64
+  #   8:
+  #     MATERIAL: ELYTRA
+  #     AMOUNT: 1
+
+# Auction -> My Listings menu configuration
+# Page 1 (free rank): 18 List slots + 27 Donut+ locks. Page 2: 45 Donut++ locks
+# (all five content rows), Previous page on the left. Visual slots follow rank, not listing limit.
+YOUR-ITEMS:
+  TITLE: 'Auction -> My Listings'
+  SIZE: 54
+  UNLOCKED-SLOTS: 18
+  DONUT-PLUS-SLOTS: 45
+  PLUS-PAGE-SLOTS: 45
+  SELL-NOW-BUTTON:
+    SLOT: 0
+    MATERIAL: GRAY_STAINED_GLASS_PANE
+    NAME: '&fList'
+    LORE:
+    - '&o&7Put an item up for sale'
+  EMPTY-SLOT:
+    MATERIAL: GRAY_STAINED_GLASS_PANE
+    NAME: '&fList'
+    LORE:
+    - '&o&7Put an item up for sale'
+  LOCKED-SLOT:
+    MATERIAL: RED_STAINED_GLASS_PANE
+    NAME: '&cLocked'
+    LORE:
+    - '&fMore slots come with Donut&b+'
+  LOCKED-PLUS-SLOT:
+    MATERIAL: RED_STAINED_GLASS_PANE
+    NAME: '&cLocked'
+    LORE:
+    - '&fEven more slots come with Donut&b++'
+  ACTIVE-ITEM:
+    PRICE-FORMAT: '&7Price: &a${price}'
+    EXPIRES-FORMAT: '&7Expires in: &e{time}'
+    CANCEL-LORE: '&cTake it off the market'
+  BUTTONS:
+    PREV:
+      SLOT: 45
+      MATERIAL: ARROW
+      NAME: '&fPrevious page'
+      LORE:
+      - '&o&7One page back'
+    FILTER:
+      SLOT: 47
+      MATERIAL: HOPPER
+      NAME: '&fFilter'
+      LORE:
+      - '&o&7Next option'
+      # The names of the options below the lore
+      OPTIONS:
+        DEFAULT: 'Default'
+        LOWEST_PRICE: 'Lowest Price'
+        HIGHEST_PRICE: 'Highest Price'
+        RECENTLY_LISTED: 'Recently Listed'
+    QUICK-BUY:
+      SLOT: 48
+      MATERIAL: ENDER_CHEST
+      NAME: '&fQuick Buy'
+      LORE:
+      - '&o&7Open it'
+    AUCTION:
+      SLOT: 49
+      MATERIAL: ANVIL
+      NAME: '&fAuction'
+      LORE:
+      - '&o&7Open it'
+    SEARCH:
+      SLOT: 50
+      MATERIAL: SPYGLASS
+      NAME: '&fSearch'
+      LORE:
+      - '&o&7Start a search'
+      ACTIVE-QUERY-LORE:
+      - '&7Current: &e{query}'
+      - '&8Right-click to clear'
+    TRANSACTIONS:
+      SLOT: 51
+      MATERIAL: WRITABLE_BOOK
+      NAME: '&fTransactions'
+      LORE:
+      - '&o&7What you bought and sold'
+    NEXT:
+      SLOT: 53
+      MATERIAL: ARROW
+      NAME: '&fNext page'
+      LORE:
+      - '&o&7One page forward'
+
+# Put an item up for sale (5-slot hopper menu) configuration
+INSERT-ITEM:
+  TITLE: 'Put an item up for sale'
+  DECLINE-BUTTON:
+    SLOT: 0
+    MATERIAL: RED_STAINED_GLASS_PANE
+    NAME: '&cCancel'
+    LORE:
+    - '&7Click to cancel and return'
+  ACCEPT-BUTTON:
+    SLOT: 4
+    MATERIAL: LIME_STAINED_GLASS_PANE
+    NAME: '&fConfirm'
+    LORE:
+    - '&o&7Yes, go ahead'
+  ESTIMATED-PRICE-FORMAT: '&a$ &f{price}'
+
+# Confirm Listing (27-slot chest menu) configuration
+CONFIRM-LISTING:
+  TITLE: 'Confirm Listing'
+  SIZE: 27
+  DECLINE-BUTTON:
+    SLOT: 11
+    MATERIAL: RED_STAINED_GLASS_PANE
+    NAME: '&cCancel'
+    LORE:
+    - '&o&7Click to cancel the sale'
+  ACCEPT-BUTTON:
+    SLOT: 15
+    MATERIAL: LIME_STAINED_GLASS_PANE
+    NAME: '&fConfirm'
+    LORE:
+    - '&o&7Click to sell'
+  PREVIEW-ITEM:
+    SLOT: 13
+    NOTICE-LINE-1: '&fPlayers can buy this'
+    NOTICE-LINE-2: '&ffrom you for &#00FC00$ &#00FC00{price}'
+    # Only shown when TAX_PERCENT in auction-house.yml is above 0
+    PAYOUT-LINE: '&7You get &#00FC00$ &#00FC00{payout}'
+
+# Transactions log (54-slot chest menu) configuration
+TRANSACTIONS:
+  TITLE: 'Transactions (Page {page})'
+  SIZE: 54
+  END-OF-LIST:
+    MATERIAL: PAPER
+    NAME: '&cYou''ve reached the end'
+    LORE:
+    - '&fTransactions only last 90d'
+  BUTTONS:
+    STATS:
+      SLOT: 48
+      MATERIAL: BOOK
+      NAME: '&fStats'
+      LORE-SPENT: '&fTotal Spent: &a${spent}'
+      LORE-MADE: '&fTotal Made: &a${made}'
+    REFRESH:
+      SLOT: 49
+      MATERIAL: WRITABLE_BOOK
+      NAME: '&fTransactions'
+      LORE:
+      - '&o&7Load the list again'
+    SEARCH:
+      SLOT: 50
+      MATERIAL: OAK_SIGN
+      NAME: '&fSearch'
+      LORE:
+      - '&o&7Start a search'
+      ACTIVE-QUERY-LORE:
+      - '&7Current: &e{query}'
+      - '&8Right-click to clear'
+    PREV-PAGE:
+      SLOT: 45
+      MATERIAL: ARROW
+      NAME: '&fPrevious Page'
+      LORE:
+      - '&7Page {page}'
+    NEXT-PAGE:
+      SLOT: 53
+      MATERIAL: ARROW
+      NAME: '&fNext Page'
+      LORE:
+      - '&7Page {page}'
+    BACK:
+      SLOT: -1
+      MATERIAL: ARROW
+      NAME: '&fBack'
+      LORE:
+      - '&7Back to My Listings'
